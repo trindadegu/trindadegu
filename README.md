@@ -1,6 +1,13 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" />
+
 # Olá, eu sou o Gustavo Costa Trindade 👋
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=T%C3%A9cnico+em+Desenvolvimento+de+Sistemas;Em+busca+de+est%C3%A1gio+em+Tecnologia+e+Dados;Banco+de+Dados+na+FIAP+em+2027)](https://git.io/typing-svg)
+
+![Profile views](https://komarev.com/ghpvc/?username=trindadegu&color=blueviolet&style=flat-square)
+
 🎓 Técnico em Desenvolvimento de Sistemas — SENAI Morvan Figueiredo (concluído em 2026)
+🎓 Ensino Médio — SESI AE Carvalho (concluído em 2026, integrado ao SENAI)
 💼 Em busca de estágio em tecnologia e dados
 🎯 Próximo passo: graduação em Banco de Dados na FIAP (2027)
 
@@ -15,10 +22,23 @@ Tenho interesse especial em dados e banco de dados, e estou tirando a certifica�
 - **Trilha** — plataforma de avaliação de professores e escuta pedagógica (Django, PostgreSQL, Render). Projeto final do curso técnico, feito em equipe. Repositório: https://github.com/eduroqu3/Trilha
 - **Sistema de gestão para clínica veterinária** — cadastro de tutores, pets e agendamentos (Python, Flask, MySQL).
 
-## Tecnologias
+## 🛠️ Tecnologias
 
-Python · Django · Flask · MySQL · PostgreSQL · HTML · CSS · JavaScript · Git · GitHub
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,py,django,flask,mysql,postgres,git,github,figma,supabase&theme=dark)](https://skillicons.dev)
+
+## 📊 Estatísticas
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=trindadegu&show_icons=true&theme=dark)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=trindadegu&layout=compact&theme=dark)
+![Sequência de contribuições](https://streak-stats.demolab.com?user=trindadegu&theme=dark)
+![Gráfico de atividades](https://github-readme-activity-graph.vercel.app/graph?username=trindadegu&theme=github-dark)
+
+## 🐍 Contribuições
+
+![Snake](https://raw.githubusercontent.com/trindadegu/trindadegu/output/github-snake-dark.svg)
 
 ## 📫 Como me encontrar
 
 - LinkedIn: https://www.linkedin.com/in/gustavo-trindade-56179534a/
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
