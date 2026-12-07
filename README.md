@@ -18,3 +18,7 @@ Tenho interesse especial em dados e banco de dados, e estou tirando a certifica�
 ## Tecnologias
 
 Python · Django · Flask · MySQL · PostgreSQL · HTML · CSS · JavaScript · Git · GitHub
+
+## 📫 Como me encontrar
+
+- LinkedIn: https://www.linkedin.com/in/gustavo-trindade-56179534a/
