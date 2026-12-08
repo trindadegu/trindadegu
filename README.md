@@ -32,10 +32,9 @@ Tenho interesse especial em dados e banco de dados, e estou tirando a certifica�
 
 ## 📊 Estatísticas
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=trindadegu&show_icons=true&theme=dark)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=trindadegu&layout=compact&theme=dark)
+![Estatísticas do GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=trindadegu&theme=github_dark)
+![Linguagens mais usadas](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=trindadegu&theme=github_dark)
 ![Sequência de contribuições](https://streak-stats.demolab.com?user=trindadegu&theme=dark)
-![Gráfico de atividades](https://github-readme-activity-graph.vercel.app/graph?username=trindadegu&theme=github-dark)
 
 ## 🐍 Contribuições
 
