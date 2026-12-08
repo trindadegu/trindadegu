@@ -21,10 +21,14 @@ Tenho interesse especial em dados e banco de dados, e estou tirando a certifica�
 
 - **Trilha** — plataforma de avaliação de professores e escuta pedagógica (Django, PostgreSQL, Render). Projeto final do curso técnico, feito em equipe. Repositório: https://github.com/eduroqu3/Trilha
 - **Sistema de gestão para clínica veterinária** — cadastro de tutores, pets e agendamentos (Python, Flask, MySQL).
+- **Personal Training Hub** — app para personal trainers (React 19, TypeScript, TanStack, Tailwind, Supabase, Stripe). Repositório: https://github.com/trindadegu/personal-training-hub
+- **Sistema de Chamados** — sistema de chamados (Angular 19, TypeScript, RxJS). Repositório: https://github.com/trindadegu/projeto-ANGULAR
+- **Sistema Clínica** — sistema para clínica (React 19, Vite, Tailwind, Supabase). Repositório: https://github.com/trindadegu/react.js
 
 ## 🛠️ Tecnologias
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,py,django,flask,mysql,postgres,git,github,figma,supabase&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,vue,tailwind&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,django,flask,nodejs,express,mysql,postgres,supabase,git,github,figma,vite&theme=dark)](https://skillicons.dev)
 
 ## 📊 Estatísticas
 
