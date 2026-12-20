@@ -2,28 +2,49 @@
 
 # Olá, eu sou o Gustavo Costa Trindade 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=T%C3%A9cnico+em+Desenvolvimento+de+Sistemas;Em+busca+de+est%C3%A1gio+em+Tecnologia+e+Dados;Banco+de+Dados+na+FIAP+em+2027)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=T%C3%A9cnico+em+Desenvolvimento+de+Sistemas;Em+busca+de+est%C3%A1gio+em+Tecnologia+e+Dados;Banco+de+Dados+-+Data+Science+na+FIAP;Projetos+web+com+Python%2C+React+e+SQL)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=trindadegu&color=blueviolet&style=flat-square)
 
-🎓 Técnico em Desenvolvimento de Sistemas — SENAI Morvan Figueiredo (concluído em 2026)
-🎓 Ensino Médio — SESI AE Carvalho (concluído em 2026, integrado ao SENAI)
-💼 Em busca de estágio em tecnologia e dados
-🎯 Próximo passo: graduação em Banco de Dados na FIAP (2027)
+🎓 Técnico em Desenvolvimento de Sistemas — SENAI Morvan Figueiredo (concluído em 2026)  
+🎓 Aprovado e matriculado em **Banco de Dados - Data Science na FIAP** (início em 2027)  
+☁️ Certificação **Microsoft AI-103** agendada para 27/01/2027  
+💼 Em busca de **estágio em Tecnologia e Dados** em São Paulo
 
 ## Sobre mim
 
-Concluí o curso técnico em Desenvolvimento de Sistemas no SENAI Morvan Figueiredo, em São Paulo. No TCC, desenvolvi com minha equipe o Trilha, uma plataforma de avaliação de professores e escuta pedagógica, com Django e PostgreSQL — da modelagem do banco de dados à apresentação do projeto.
+Concluí o curso técnico em Desenvolvimento de Sistemas no SENAI Morvan Figueiredo e sigo para a graduação em Banco de Dados - Data Science na FIAP. Gosto de construir sistemas completos — do modelo de dados e das regras de negócio no servidor até a interface que a pessoa realmente usa — e de deixar cada projeto documentado, testado e publicado quando possível.
 
-Tenho interesse especial em dados e banco de dados, e estou tirando a certificação Microsoft AI-103 (Azure AI).
+Meu foco é tecnologia e dados: Python, SQL, desenvolvimento web full-stack e, agora, inteligência artificial aplicada com Azure.
 
-## Projetos
+## 🚀 Projetos em destaque
 
-- **Trilha** — plataforma de avaliação de professores e escuta pedagógica (Django, PostgreSQL, Render). Projeto final do curso técnico, feito em equipe. Repositório: https://github.com/eduroqu3/Trilha
-- **Sistema de gestão para clínica veterinária** — cadastro de tutores, pets e agendamentos (Python, Flask, MySQL).
-- **Personal Training Hub** — app para personal trainers (React 19, TypeScript, TanStack, Tailwind, Supabase, Stripe). Repositório: https://github.com/trindadegu/personal-training-hub
-- **Sistema de Chamados** — sistema de chamados (Angular 19, TypeScript, RxJS). Repositório: https://github.com/trindadegu/projeto-ANGULAR
-- **Sistema Clínica** — sistema para clínica (React 19, Vite, Tailwind, Supabase). Repositório: https://github.com/trindadegu/react.js
+### Personal Training Hub
+Plataforma para personal trainer gerenciar alunos, planos, treinos, check-ins, financeiro e pagamentos, com área do aluno.
+
+- **Demo:** https://personal-training-hub-alpha.vercel.app
+- **Código:** https://github.com/trindadegu/personal-training-hub
+- **Stack:** React 19, TypeScript, TanStack Start/Router/Query, Tailwind CSS, Supabase/PostgreSQL, Stripe
+
+### Espaço Estética
+Site e sistema de agendamento para clínica de estética, com horários calculados pela duração do serviço, confirmação pelo WhatsApp e painel administrativo protegido.
+
+- **Demo:** https://espaco-estetica-gamma.vercel.app
+- **Código:** https://github.com/trindadegu/estetica
+- **Stack:** Next.js, TypeScript, Tailwind CSS, Supabase Auth/PostgreSQL, Row Level Security, Vercel
+
+### Dom Gordons
+Sistema de agendamento para barbearia: catálogo de serviços, disponibilidade calculada no servidor, conta do cliente, cancelamento/remarcação e painel da equipe, com 30 testes automatizados.
+
+- **Código:** https://github.com/trindadegu/Dom-gordons
+- **Stack:** Python, Django, PostgreSQL (SQLite em desenvolvimento), HTML/CSS/JavaScript
+
+### Trilha — TCC
+Plataforma de avaliação de professores e escuta pedagógica desenvolvida em equipe como projeto final do curso técnico, com anonimato estrutural e resultados agregados.
+
+- **Demo:** https://trilhaatual.onrender.com
+- **Código:** https://github.com/eduroqu3/Trilha
+- **Stack:** Python, Django, PostgreSQL/Supabase, Tailwind CSS, Render
 
 ## 🛠️ Tecnologias
 
